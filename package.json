@@ -1,0 +1,32 @@
+{
+  "name": "langgraph-tutorial",
+  "version": "1.0.0",
+  "description": "零基础入门 LangGraph.js 教程 - 智能客服助手案例",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "LangGraph",
+    "ai",
+    "agent",
+    "tutorial"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/core": "^1.1.27",
+    "@langchain/deepseek": "^1.0.13",
+    "@langchain/langgraph": "^1.1.4",
+    "dotenv": "^17.3.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
